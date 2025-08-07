@@ -1,1 +1,92 @@
+* {
+  box-sizing: border-box;
+}
 
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #e6f9e6, #ccf2cc);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.calculadora {
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 12px 25px rgba(0, 100, 0, 0.2);
+  width: 350px;
+  text-align: center;
+  border: 2px solid #a5d6a7;
+}
+
+.calculadora h1 {
+  margin-bottom: 10px;
+  color: #2e7d32;
+  font-size: 24px;
+}
+
+.autor {
+  font-size: 14px;
+  color: #4caf50;
+  margin-bottom: 20px;
+}
+
+.calculadora label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: bold;
+  color: #388e3c;
+}
+
+.calculadora input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 10px;
+  border: 1px solid #b2dfdb;
+  border-radius: 10px;
+  background-color: #f1f8e9;
+  transition: 0.3s;
+}
+
+.calculadora input[type="number"]:focus {
+  border-color: #66bb6a;
+  outline: none;
+  background-color: #e8f5e9;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.botones button {
+  flex: 1 1 45%;
+  padding: 12px 0;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #66bb6a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.botones button:hover {
+  background-color: #4caf50;
+}
+
+#resultado {
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1b5e20;
+}
